@@ -23,4 +23,4 @@ how to allow it. The formulae are built or installed locally and are not affecte
 
 ## Licence
 
-The files in this repository are MIT licensed. Each program has its own licence in its own repository.
+Each program has its own licence in its own repository.
