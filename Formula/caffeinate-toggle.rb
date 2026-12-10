@@ -40,5 +40,6 @@ class CaffeinateToggle < Formula
   test do
     assert_path_exists prefix/"Caffeinate Toggle.app/Contents/MacOS/CaffeinateToggle"
     system "codesign", "--verify", prefix/"Caffeinate Toggle.app"
+    assert_match "launch at login:", shell_output("#{bin}/caffeinate-toggle --login-item status")
   end
 end

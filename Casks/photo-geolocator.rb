@@ -12,6 +12,8 @@ cask "photo-geolocator" do
 
   app "Geolocation Workbench.app"
 
+  zap trash: "~/Library/Application Support/Geolocation Workbench"
+
   caveats <<~EOS
     This app is ad-hoc signed and not notarised by Apple, so macOS blocks its first launch.
     To allow it, either open System Settings > Privacy & Security and choose Open Anyway
