@@ -15,6 +15,7 @@ Current Homebrew only loads formulae and casks from a tap you have trusted, whic
 | `caffeinate-toggle` | formula | Menu bar switch for the macOS `caffeinate` command. Built on your Mac. |
 | `unlist` | formula | Local personal-data exposure monitor and removal tool: CLI and MCP server. |
 | `photo-geolocator` | cask | Photo Geolocation Workbench. Apple silicon only. |
+| `casework` | cask | Scoped collection and face-clustering investigative workbench. Apple silicon only. |
 
 ## Casks and Gatekeeper
 
